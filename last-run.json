@@ -1,20 +1,20 @@
 ﻿{
-    "version":  "2026-11-30T2206Z",
+    "version":  "2026-12-07T2229Z",
     "files":  {
                   "catalog":  {
                                   "path":  "catalog.tsv.gz",
-                                  "bytes":  2325654,
-                                  "sha256":  "322b085ab5aa3b778dc762baf23a5703f3589fb20e1b0c3b0d6392ac933ab8c3"
+                                  "bytes":  2339692,
+                                  "sha256":  "63b52314e9e4fafd399c5b5defb7a966bb76799171843aee8320cfd6a607c1ce"
                               },
                   "discover":  {
                                    "path":  "discover.json",
-                                   "bytes":  633951,
-                                   "sha256":  "d7861dbeb44469af765c2b11a9af1a92a85f40963a6cdfe986dc68b735bd86fe"
+                                   "bytes":  619101,
+                                   "sha256":  "463aa2a4c03b302f540b145f02c70bc775617371280b8e09c3c3dffb019e1173"
                                },
                   "posters":  {
                                   "path":  "discover-posters.zip",
-                                  "bytes":  3569479,
-                                  "sha256":  "37d5642e4b4099587b1063b9c20d8730a52a2c85b11f119df6c9dd3b0df58cad"
+                                  "bytes":  3575161,
+                                  "sha256":  "1a27e3d586da4751b3cf072fd1b3076b6749885091c120d1afe9b8b5c625d353"
                               }
               }
 }
